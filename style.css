@@ -881,14 +881,14 @@ p {
 
 .ff-row {
   display: grid;
-  grid-template-columns: 112px minmax(0, 1fr) 102px;
+  grid-template-columns: 112px minmax(0, 1fr) 118px;
   align-items: center;
   gap: 0.65rem;
   font-size: 0.77rem;
 }
 
 .ff-modal .ff-row {
-  grid-template-columns: 138px minmax(0, 1fr) 142px;
+  grid-template-columns: 136px minmax(0, 1fr) 174px;
   font-size: 0.8rem;
 }
 
@@ -959,19 +959,28 @@ p {
 }
 
 .ff-axis {
-  display: flex;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: 112px minmax(0, 1fr) 118px;
+  gap: 0.65rem;
   margin-top: 0.45rem;
-  padding-left: 122px;
-  padding-right: 112px;
   font-family: var(--font-mono);
   font-size: 0.67rem;
   color: var(--ink-faint);
 }
 
 .ff-modal .ff-axis {
-  padding-left: 148px;
-  padding-right: 152px;
+  grid-template-columns: 136px minmax(0, 1fr) 174px;
+}
+
+.ff-axis-ticks {
+  grid-column: 2;
+  display: flex;
+  justify-content: space-between;
+}
+
+.ff-axis-note {
+  grid-column: 3;
+  text-align: right;
 }
 
 .pillars-label {
@@ -2088,8 +2097,16 @@ p {
 
   .ff-axis,
   .ff-modal .ff-axis {
-    padding-left: 0;
-    padding-right: 0;
+    grid-template-columns: 1fr;
+  }
+
+  .ff-axis-ticks,
+  .ff-axis-note {
+    grid-column: 1;
+  }
+
+  .ff-axis-note {
+    text-align: left;
   }
 
   .lightbox-dialog {

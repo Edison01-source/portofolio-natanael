@@ -427,10 +427,12 @@
     },
   };
 
-  const fmtRp = (num) => {
-    const formatted = num.toLocaleString(currentLang === "en" ? "en-US" : "id-ID");
-    return currentLang === "en" ? `IDR ${formatted}` : `Rp${formatted}`;
-  };
+  const fmtNum = (num) => num.toLocaleString(currentLang === "en" ? "en-US" : "id-ID");
+
+  const fmtRp = (num) => (currentLang === "en" ? `IDR ${fmtNum(num)}` : `Rp${fmtNum(num)}`);
+
+  const fmtRange = (low, high) =>
+    currentLang === "en" ? `IDR ${fmtNum(low)}–${fmtNum(high)}` : `Rp${fmtNum(low)}–${fmtNum(high)}`;
 
   const buildFootballFieldHTML = (ff, detailed = false) => {
     const span = ff.max - ff.min;
@@ -452,8 +454,8 @@
           : "";
         const rangeText =
           detailed && bar.mid
-            ? `${fmtRp(bar.low)}–${fmtRp(bar.high)} (${bar.mid.toLocaleString(currentLang === "en" ? "en-US" : "id-ID")})`
-            : `${fmtRp(bar.low)}–${fmtRp(bar.high)}`;
+            ? `${fmtRange(bar.low, bar.high)} (${fmtNum(bar.mid)})`
+            : fmtRange(bar.low, bar.high);
         const tooltip = bar.mid
           ? `${bar.label}: Low ${fmtRp(bar.low)} | Base ${fmtRp(bar.mid)} | High ${fmtRp(bar.high)}`
           : `${bar.label}: ${fmtRp(bar.low)} – ${fmtRp(bar.high)}`;
@@ -472,6 +474,12 @@
       })
       .join("");
 
+    const axisNote = detailed
+      ? currentLang === "en"
+        ? "Low–High (Base)"
+        : "Low–High (Base)"
+      : "";
+
     return `
       <div class="ff-header">
         <span class="ff-title">${titleText}</span>
@@ -482,9 +490,12 @@
       </div>
       <div class="ff-rows">${rowsHtml}</div>
       <div class="ff-axis tabular">
-        <span>${fmtRp(ff.min)}</span>
-        <span>${fmtRp(midAxis)}</span>
-        <span>${fmtRp(ff.max)}</span>
+        <div class="ff-axis-ticks">
+          <span>${fmtNum(ff.min)}</span>
+          <span>${fmtNum(midAxis)}</span>
+          <span>${fmtNum(ff.max)}</span>
+        </div>
+        ${axisNote ? `<span class="ff-axis-note">${axisNote}</span>` : ""}
       </div>
     `;
   };
