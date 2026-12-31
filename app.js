@@ -5,9 +5,7 @@
    ========================================================================== */
 
 (() => {
-  /* Optional direct form endpoint (Formspree URL e.g. "https://formspree.io/f/xxxxxx")
-     Leave empty to use pre-filled mailto + Copy Draft fallback. */
-  const FORM_ENDPOINT = "";
+  const FORM_ENDPOINT = "https://formspree.io/f/mbgybzzq";
   const TARGET_EMAIL = "natanaelwongkar14@gmail.com";
 
   const header = document.getElementById("site-header");
@@ -72,7 +70,7 @@
     "facts.d3": "KSPM GI-BEI Universitas Palangka Raya (2026–Present)",
     "facts.k4": "Creative & Visual",
     "facts.v4": "3rd Place",
-    "facts.d4": "“Save Our Borneo” Short Film Competition 2026 & Publication Design",
+    "facts.d4": "Short Film “Pukul Satu” (Save Our Borneo, 2026) & Publication Design",
 
     "research.title": "Equity Research",
     "research.note":
@@ -118,15 +116,14 @@
       "Born from my role as <em>Stocklab Competition Game Master</em> at KSPM GI-BEI UPR, this app digitizes stock-trading simulation using a <strong>server-authoritative</strong> architecture so player coins, bids, and market intel cards remain strictly private on the server. Includes player views, public <code>/spectator</code> mode, supervisor &amp; judge panels, tournament mode, and Zoom/YouTube broadcast overlays.",
     "projects.stocklabCta": "View GitHub Repository ↗",
     "projects.filmTag": "Creative Work · Award",
-    "projects.filmTitle": "Short Film “Save Our Borneo” — 3rd Place",
-    "projects.filmSub": "Short Film Production on Kalimantan Environmental Conservation",
+    "projects.filmTitle": "Short Film “Pukul Satu” — 3rd Place",
+    "projects.filmSub": "Short Film Competition by Save Our Borneo (2026)",
     "projects.filmDesc":
-      "Combines issue research with visual storytelling to spotlight environmental preservation in Kalimantan — bridging my creative background with my focus on Environmental, Social, and Governance (ESG) analysis in capital markets.",
+      "Short film titled “Pukul Satu” awarded 3rd Place in the competition organized by Save Our Borneo (2026). Pairs environmental issue awareness in Kalimantan with visual storytelling — complementing my ESG research focus in capital markets.",
     "projects.pillRank": "3rd Place (2026)",
-    "projects.pillEsg": "Environmental & ESG Advocacy",
-    "projects.pillDesign": "Publication Design",
-    "projects.filmCtaGallery": "View Poster & Event Gallery",
-    "projects.filmCtaContact": "Creative Collaboration",
+    "projects.pillEsg": "Environment & ESG",
+    "projects.filmCtaWatch": "Watch “Pukul Satu” on YouTube ↗",
+    "projects.filmCtaGallery": "View Poster Work",
 
     "exp.title": "Experience & Education",
     "exp.tabAll": "All",
@@ -141,9 +138,9 @@
     "exp.span2026": "2026 – Present",
     "exp.kspm1Title": "Vice Chairman <span>(Wakil Ketua Umum)</span>",
     "exp.kspm1b1": "Assist the Chairman in coordinating cross-division performance and overseeing strategic organizational initiatives.",
-    "exp.kspm1b2": "Oversaw <strong>Investment Celebration Week (ICW) 2026</strong> from April through the flagship <em>Capital Market Talk Show</em> on May 16, 2026.",
-    "exp.kspm1b3": "Led <strong>Investor Connect</strong> (Sept 10–12, 2026): corporate visit to PT United Tractors Tbk (UNTR) and <em>Investor Gathering</em> with KSPM FEB Universitas Lambung Mangkurat.",
-    "exp.kspm1b4": "Managed <strong>Investopia Competition 2026</strong> via structured team delegation through the finals on October 31, 2026.",
+    "exp.kspm1b2": "Oversaw <strong>Investment Celebration Week (ICW) 2026</strong> from April through the flagship <em>Capital Market Talk Show</em> on May 16, 2026, drawing <strong>300–400 attendees</strong> (overflowing the 300-seat hall setup).",
+    "exp.kspm1b3": "Led <strong>Investor Connect</strong> (Sept 10–12, 2026): brought <strong>32 internal KSPM GI-BEI UPR delegates</strong> for a corporate visit to PT United Tractors Tbk (UNTR) and an <em>Investor Gathering</em> with <strong>50 representatives from KSPM FEB ULM</strong>.",
+    "exp.kspm1b4": "Managed <strong>Investopia Competition 2026</strong> (<strong>50 individual participants</strong>) via structured team delegation through the finals on October 31, 2026.",
     "exp.kspm2b1": "<em>Competition Committee Member</em> for InvesTopia 2025 and <em>Liaison Officer (LO)</em> accompanying finalists of <strong>Borneo Online Trading Competition (BOTC) 2025</strong>.",
     "exp.kspm2b2": "<em>Person in Charge (PIC)</em> for Company Visit &amp; Investor Gathering and core R&amp;D team member during ICW 2025.",
     "exp.kspm2b3": "Served as <em>Speaker</em> for <em>Saturday Investment Talk (SIT)</em> and <em>Game Master</em> for Stocklab Competition.",
@@ -181,10 +178,10 @@
     "gallery.tagDesign": "Publication Design",
     "gallery.c1Sub": "Top 10 Finalist · BUVA Equity Research & Stock Trading",
     "gallery.c2Title": "Corporate Visit to PT United Tractors Tbk (UNTR)",
-    "gallery.c2Sub": "Banjarmasin Branch · Investor Connect Day 2 (Sept 11, 2026)",
-    "gallery.c3Sub": "Flagship capital market talk show by KSPM UPR · May 16, 2026",
-    "gallery.c4Sub": "September 12, 2026 · FEB Universitas Lambung Mangkurat",
-    "gallery.c5Sub": "Capital market & Stocklab competition management",
+    "gallery.c2Sub": "32 internal delegates · Banjarmasin Branch (Sept 11, 2026)",
+    "gallery.c3Sub": "300–400 attendees (exceeding 300 seats) · May 16, 2026",
+    "gallery.c4Sub": "32 UPR delegates × 50 ULM attendees · Sept 12, 2026",
+    "gallery.c5Sub": "50 individual participants · Stocklab Competition (Oct 31, 2026)",
     "gallery.c6Sub": "Execution & finalist accompaniment for BOTC",
     "gallery.c8Title": "Investor Gathering Meeting with KSPM FEB ULM",
     "gallery.c8Sub": "Inter-organizational preparation · Investor Connect Day 2",
@@ -194,7 +191,7 @@
 
     "about.title": "Beyond the Numbers",
     "about.lead":
-      "3rd Place Winner in the “Save Our Borneo” Short Film Competition (2026) — pairing analytical rigor with visual storytelling.",
+      '3rd Place Winner in the Save Our Borneo Short Film Competition (2026) with “Pukul Satu” — <a class="about-video-link" href="https://youtu.be/6EBYyqHpeT4" target="_blank" rel="noopener">watch on YouTube ↗</a>.',
     "about.desc":
       "Alongside the two national research finalist placements above, I sharpen market intuition through trading and simulation competitions:",
     "about.unicDate": "Aug 2025",
@@ -224,7 +221,7 @@
     "form.opt4": "Other",
     "form.msgLabel": "Message",
     "form.msgPh": "Briefly share the opportunity, timeline, or topic you'd like to discuss...",
-    "form.submit": "Open in Email App",
+    "form.submit": "Send Message",
     "form.submitDirect": "Send Message",
     "form.copyDraft": "Copy Message Draft",
 
@@ -522,7 +519,7 @@
     // Update submit button label if direct endpoint is configured
     const submitBtn = document.getElementById("submit-btn");
     if (submitBtn && FORM_ENDPOINT) {
-      submitBtn.textContent = currentLang === "en" ? I18N_EN["form.submitDirect"] : "Kirim Pesan Langsung";
+      submitBtn.textContent = currentLang === "en" ? I18N_EN["form.submitDirect"] : "Kirim Pesan";
     }
 
     // Highlight active language indicator in header toggle
@@ -917,7 +914,10 @@
         const res = await fetch(FORM_ENDPOINT, {
           method: "POST",
           headers: { "Content-Type": "application/json", Accept: "application/json" },
-          body: JSON.stringify(payload),
+          body: JSON.stringify({
+            ...payload,
+            _subject: `[Portofolio] ${payload.keperluan} — ${payload.nama}`,
+          }),
         });
         if (!res.ok) throw new Error("HTTP error");
         form.reset();

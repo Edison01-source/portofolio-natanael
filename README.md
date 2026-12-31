@@ -6,7 +6,7 @@ Website portofolio statis untuk **Natanael Wongkar** — Mahasiswa S1 Manajemen 
 
 ## Fitur Utama
 - **Equity Research Showcase (`IDX: PGEO` & `IDX: BUVA`)** lengkap dengan grafik rentang valuasi **Football Field**, 4 pilar kontribusi analitis (*Business Description*, *Macroeconomic*, *Industry Overview*, *ESG*), modal ringkasan detail, *disclaimer* riset akademis, dan **PDF Ringkasan 1 Halaman** versi publik (bebas halaman tanda tangan/NIM).
-- **Proyek & Inisiatif:** Sorotan proyek open-source [Stocklab by Money Lab](https://github.com/Edison01-source/stocklab) (multiplayer LAN/Wi-Fi) dan film pendek *"Save Our Borneo"* (Juara 3, 2026).
+- **Proyek & Inisiatif:** Sorotan proyek open-source [Stocklab by Money Lab](https://github.com/Edison01-source/stocklab) (multiplayer LAN/Wi-Fi) dan film pendek *"Pukul Satu"* (Juara 3 Lomba Short Film oleh Save Our Borneo, 2026 — [YouTube](https://youtu.be/6EBYyqHpeT4)).
 - **Pengalaman & Pendidikan Interaktif:** Filter tab (*Organisasi*, *Pengalaman Kerja*, *Pendidikan*).
 - **Dokumentasi & Karya (10 Item):** Tata letak editorial `2-3-3-2` berbasis urutan gengsi dengan filter kategori dan **Lightbox** bernavigasi keyboard.
 - **Dwibahasa (`ID / EN`) & Mode Gelap (*Dark Mode*):** Tersimpan otomatis di `localStorage`.
@@ -31,7 +31,5 @@ Website portofolio statis untuk **Natanael Wongkar** — Mahasiswa S1 Manajemen 
         └── ... (10 foto dokumentasi & poster teroptimasi)
 ```
 
-## Menghubungkan Form Kontak Langsung (Opsional)
-Saat ini form kontak membuka aplikasi email (`mailto:`) dengan tombol salin draf. Untuk pengiriman langsung ke inbox Gmail via Formspree:
-1. Buat form gratis di [Formspree](https://formspree.io/) dengan email tujuan `natanaelwongkar14@gmail.com`.
-2. Isi konstanta `FORM_ENDPOINT` di bagian atas `app.js` dengan URL endpoint Formspree Anda (contoh: `"https://formspree.io/f/xxxxxxx"`).
+## Formulir Kontak
+Formulir kontak terhubung langsung ke **Formspree** untuk pengiriman pesan ke email tujuan, dilengkapi tombol **Salin Draf Pesan** sebagai cadangan.

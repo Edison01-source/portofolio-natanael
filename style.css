@@ -421,6 +421,29 @@ p {
   align-items: center;
 }
 
+.hero-identity {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  margin-bottom: 1.35rem;
+}
+
+.hero-avatar {
+  width: 68px;
+  height: 68px;
+  border-radius: 16px;
+  object-fit: cover;
+  object-position: center 18%;
+  border: 2px solid var(--border-strong);
+  box-shadow: var(--shadow-sm);
+  flex-shrink: 0;
+  background: var(--surface-alt);
+}
+
+.hero-identity .eyebrow {
+  margin-bottom: 0;
+}
+
 .eyebrow {
   display: inline-flex;
   align-items: center;
@@ -1384,6 +1407,17 @@ p {
   margin-bottom: 1rem;
 }
 
+.about-video-link {
+  color: #7bd6a8;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-weight: 600;
+}
+
+.about-video-link:hover {
+  color: #b4f0d1;
+}
+
 .about-desc {
   color: var(--dark-muted);
   margin-bottom: 1.25rem;
@@ -2005,6 +2039,23 @@ p {
 
   .brand-text {
     font-size: 0.95rem;
+  }
+
+  .hero-identity {
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .hero-avatar {
+    width: 58px;
+    height: 58px;
+    border-radius: 14px;
+  }
+
+  .hero-identity .eyebrow {
+    font-size: 0.76rem;
+    padding: 0.36rem 0.75rem;
+    border-radius: 14px;
   }
 
   .facts,
