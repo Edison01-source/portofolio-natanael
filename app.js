@@ -96,7 +96,7 @@
       "ESG Risk Rating of <strong>7.1</strong> (<em>Negligible Risk</em>, Global Top 50 ESG 2025), 3 Gold PROPER awards, ASEAN CG 122.52, and 4.29M tCO&#8322;eq avoided.",
 
     "buva.subtitle": "“Stock Analysis: BUVA” — Team DNWin",
-    "buva.rank": "7th Place Finalist · UNIC 2026 Universitas Lambung Mangkurat (Aug 2026) · + Stock Trading",
+    "buva.rank": "7th Place Finalist · UNIC 2026 ULM (Aug 2026) · Trading Qualifier → BUVA Paper & Presentation, Quiz Bowl, & 1-Session Trading",
     "buva.curDate": "Jun 30, 2026",
     "buva.p1":
       "Ultra-luxury cliffside resort operator (Alila Villas Uluwatu, Ubud, Manggis, Alila SCBD, Dialoog) with Hyatt Group; ~70% gross margin &amp; <em>capital recycling</em> strategy.",
@@ -176,7 +176,7 @@
     "gallery.tagLeadIcw": "Leadership · ICW 2026",
     "gallery.tagLead": "Leadership",
     "gallery.tagDesign": "Publication Design",
-    "gallery.c1Sub": "Top 10 Finalist · BUVA Equity Research & Stock Trading",
+    "gallery.c1Sub": "Top 10 Finalist (7th Place) · Trading → BUVA Paper & Presentation, Quiz Bowl & 1-Session Trading",
     "gallery.c2Title": "Corporate Visit to PT United Tractors Tbk (UNTR)",
     "gallery.c2Sub": "32 internal delegates · Banjarmasin Branch (Sept 11, 2026)",
     "gallery.c3Sub": "300–400 attendees (exceeding 300 seats) · May 16, 2026",
@@ -359,7 +359,7 @@
         ],
       },
       id: {
-        meta: "ULM National Investment Competition (UNIC) 2026 · Universitas Lambung Mangkurat · Finalis Peringkat ke-7 · Tim DNWin",
+        meta: "ULM National Investment Competition (UNIC) 2026 · ULM · Finalis Peringkat ke-7 (Lolos Penyisihan Trading → Paper & Presentasi BUVA, Cerdas Cermat, & 1-Session Trading) · Tim DNWin",
         stats: [
           { label: "Rekomendasi", value: "BUY" },
           { label: "Target Price (12B)", value: "Rp2.365 (+235,46%)" },
@@ -392,7 +392,7 @@
         ],
       },
       en: {
-        meta: "ULM National Investment Competition (UNIC) 2026 · Universitas Lambung Mangkurat · 7th Place Finalist · Team DNWin",
+        meta: "ULM National Investment Competition (UNIC) 2026 · ULM · 7th Place Finalist (Trading Qualifier → BUVA Paper & Presentation, Quiz Bowl & 1-Session Trading) · Team DNWin",
         stats: [
           { label: "Rating", value: "BUY" },
           { label: "12M Target Price", value: "IDR 2,365 (+235.46%)" },
