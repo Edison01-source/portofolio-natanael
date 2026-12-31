@@ -861,11 +861,12 @@ p {
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   gap: 1.25rem;
 }
 
 .gallery-card {
+  grid-column: span 2;
   margin: 0;
   background: var(--surface);
   border: 1px solid var(--border);
@@ -875,6 +876,23 @@ p {
   flex-direction: column;
   box-shadow: var(--shadow-sm);
   transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+/* Balanced 2-3-3-2 editorial layout on desktop when showing all 10 items */
+.gallery-grid[data-active-filter="all"] .gallery-card:nth-child(1),
+.gallery-grid[data-active-filter="all"] .gallery-card:nth-child(2),
+.gallery-grid[data-active-filter="all"] .gallery-card:nth-child(9),
+.gallery-grid[data-active-filter="all"] .gallery-card:nth-child(10) {
+  grid-column: span 3;
+}
+
+.gallery-grid[data-active-filter="all"] .gallery-card:nth-child(1) .gallery-trigger img,
+.gallery-grid[data-active-filter="all"] .gallery-card:nth-child(2) .gallery-trigger img {
+  aspect-ratio: 16 / 9;
+}
+
+.gallery-grid[data-active-filter="kompetisi"] .gallery-card {
+  grid-column: span 3;
 }
 
 .gallery-card:hover {
@@ -1521,6 +1539,15 @@ p {
 
   .gallery-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gallery-card,
+  .gallery-grid[data-active-filter="all"] .gallery-card:nth-child(1),
+  .gallery-grid[data-active-filter="all"] .gallery-card:nth-child(2),
+  .gallery-grid[data-active-filter="all"] .gallery-card:nth-child(9),
+  .gallery-grid[data-active-filter="all"] .gallery-card:nth-child(10),
+  .gallery-grid[data-active-filter="kompetisi"] .gallery-card {
+    grid-column: span 1;
   }
 
   .exp-row {

@@ -41,25 +41,24 @@
     .map((link) => document.querySelector(link.getAttribute("href")))
     .filter(Boolean);
 
-  if ("IntersectionObserver" in window && sections.length) {
-    const navObserver = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            const id = `#${entry.target.id}`;
-            navLinks.forEach((link) => {
-              link.classList.toggle(
-                "is-active",
-                link.getAttribute("href") === id && !link.classList.contains("nav-cta")
-              );
-            });
-          }
-        });
-      },
-      { rootMargin: "-30% 0px -58% 0px" }
-    );
-    sections.forEach((section) => navObserver.observe(section));
-  }
+  const syncActiveNav = () => {
+    if (!sections.length) return;
+    const offset = (header?.offsetHeight || 72) + 120;
+    let currentId = "";
+    sections.forEach((section) => {
+      if (section.getBoundingClientRect().top <= offset) {
+        currentId = `#${section.id}`;
+      }
+    });
+    navLinks.forEach((link) => {
+      link.classList.toggle(
+        "is-active",
+        link.getAttribute("href") === currentId && !link.classList.contains("nav-cta")
+      );
+    });
+  };
+  syncActiveNav();
+  window.addEventListener("scroll", syncActiveNav, { passive: true });
 
   /* ---------- Scroll reveal ---------- */
   const revealItems = Array.from(document.querySelectorAll(".reveal"));
@@ -101,12 +100,14 @@
   });
 
   /* ---------- Gallery filter tabs ---------- */
+  const galleryGrid = document.getElementById("gallery-grid");
   const galleryButtons = Array.from(document.querySelectorAll("[data-gallery-filter]"));
   const galleryCards = Array.from(document.querySelectorAll("[data-gallery-cat]"));
 
   galleryButtons.forEach((button) => {
     button.addEventListener("click", () => {
       const target = button.dataset.galleryFilter;
+      if (galleryGrid) galleryGrid.dataset.activeFilter = target;
       galleryButtons.forEach((btn) => {
         const active = btn === button;
         btn.classList.toggle("is-active", active);

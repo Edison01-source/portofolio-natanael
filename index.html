@@ -436,33 +436,15 @@
         </div>
 
         <div class="filter-tabs" role="tablist" aria-label="Filter galeri dokumentasi">
-          <button class="filter-btn is-active" type="button" data-gallery-filter="all" role="tab" aria-selected="true">Semua (9)</button>
+          <button class="filter-btn is-active" type="button" data-gallery-filter="all" role="tab" aria-selected="true">Semua (10)</button>
           <button class="filter-btn" type="button" data-gallery-filter="kompetisi" role="tab" aria-selected="false">Kompetisi</button>
           <button class="filter-btn" type="button" data-gallery-filter="acara" role="tab" aria-selected="false">Kepemimpinan</button>
           <button class="filter-btn" type="button" data-gallery-filter="desain" role="tab" aria-selected="false">Desain Poster</button>
         </div>
       </div>
 
-      <div class="gallery-grid" id="gallery-grid">
-        <figure class="gallery-card gallery-card-poster reveal" data-gallery-cat="desain">
-          <button
-            class="gallery-trigger"
-            type="button"
-            data-lightbox-src="assets/images/poster-pubg-manfest-2026.jpg"
-            data-lightbox-title="Poster PUBG Mobile Tournament — Management Festival 2026"
-            data-lightbox-meta="Desain Publikasi · HMJM FEB UPR · September 2026"
-            data-lightbox-desc="Materi publikasi resmi untuk pendaftaran turnamen PUBG Mobile dalam rangkaian Management Festival 2026 HMJM FEB Universitas Palangka Raya."
-          >
-            <img src="assets/images/poster-pubg-manfest-2026.jpg" alt="Poster PUBG Mobile Tournament Management Festival 2026 karya Natanael Wongkar" loading="lazy">
-            <span class="gallery-overlay">Perbesar karya</span>
-          </button>
-          <figcaption>
-            <span class="gallery-tag">Desain Publikasi</span>
-            <h3>Poster PUBG Mobile Tournament</h3>
-            <p>Management Festival 2026 &middot; HMJM FEB UPR</p>
-          </figcaption>
-        </figure>
-
+      <div class="gallery-grid" id="gallery-grid" data-active-filter="all">
+        <!-- 1. Flagship: Kompetisi Nasional -->
         <figure class="gallery-card reveal" data-gallery-cat="kompetisi">
           <button
             class="gallery-trigger"
@@ -478,10 +460,31 @@
           <figcaption>
             <span class="gallery-tag">Kompetisi Nasional</span>
             <h3>Final Round Day 1 &mdash; UNIC 2026</h3>
-            <p>Finalis Peringkat ke-7 &middot; Equity Research BUVA</p>
+            <p>Finalis Peringkat ke-7 &middot; Equity Research BUVA &amp; Stock Trading</p>
           </figcaption>
         </figure>
 
+        <!-- 2. Flagship: Company Visit Emiten Blue-Chip -->
+        <figure class="gallery-card reveal" data-gallery-cat="acara">
+          <button
+            class="gallery-trigger"
+            type="button"
+            data-lightbox-src="assets/images/ic-untr-banjarmasin-2026.jpg"
+            data-lightbox-title="Company Visit PT United Tractors Tbk (UNTR) — Cabang Banjarmasin"
+            data-lightbox-meta="Investor Connect Day 2 · Kunjungan Korporasi IDX: UNTR · September 2026"
+            data-lightbox-desc="Kunjungan korporasi (Company Visit) delegasi KSPM GI-BEI Universitas Palangka Raya ke PT United Tractors Tbk (UNTR) Cabang Banjarmasin dalam rangkaian program Investor Connect 2026."
+          >
+            <img src="assets/images/ic-untr-banjarmasin-2026.jpg" alt="Kunjungan korporasi KSPM GI-BEI UPR ke PT United Tractors Tbk Cabang Banjarmasin" loading="lazy">
+            <span class="gallery-overlay">Lihat foto</span>
+          </button>
+          <figcaption>
+            <span class="gallery-tag">Company Visit &middot; IDX: UNTR</span>
+            <h3>Kunjungan ke PT United Tractors Tbk (UNTR)</h3>
+            <p>Cabang Banjarmasin &middot; Investor Connect Day 2 (Sept 2026)</p>
+          </figcaption>
+        </figure>
+
+        <!-- 3. Acara Skala Besar Auditorium -->
         <figure class="gallery-card reveal" data-gallery-cat="acara">
           <button
             class="gallery-trigger"
@@ -495,12 +498,33 @@
             <span class="gallery-overlay">Lihat foto</span>
           </button>
           <figcaption>
-            <span class="gallery-tag">Kepemimpinan</span>
+            <span class="gallery-tag">Kepemimpinan &middot; ICW 2026</span>
             <h3>Talk Show Pasar Modal ICW 2026</h3>
-            <p>Puncak rangkaian edukasi pasar modal KSPM UPR</p>
+            <p>Acara puncak edukasi pasar modal KSPM UPR &middot; 16 Mei 2026</p>
           </figcaption>
         </figure>
 
+        <!-- 4. Kolaborasi Antar-Universitas -->
+        <figure class="gallery-card reveal" data-gallery-cat="acara">
+          <button
+            class="gallery-trigger"
+            type="button"
+            data-lightbox-src="assets/images/ic-investor-gathering-2026.jpg"
+            data-lightbox-title="Investor Connect Day 3 — Investor Gathering KSPM UPR x KSPM FEB ULM"
+            data-lightbox-meta="Investor Connect Day 3 · FEB Universitas Lambung Mangkurat · 12 September 2026"
+            data-lightbox-desc="Program Investor Connect (10–12 September 2026) yang mempertemukan KSPM GI-BEI UPR dengan KSPM FEB Universitas Lambung Mangkurat untuk kolaborasi dan pertukaran wawasan pasar modal."
+          >
+            <img src="assets/images/ic-investor-gathering-2026.jpg" alt="Investor Gathering KSPM GI-BEI UPR bersama KSPM FEB ULM" loading="lazy">
+            <span class="gallery-overlay">Lihat foto</span>
+          </button>
+          <figcaption>
+            <span class="gallery-tag">Investor Connect</span>
+            <h3>Investor Gathering &times; KSPM FEB ULM</h3>
+            <p>12 September 2026 &middot; FEB Universitas Lambung Mangkurat</p>
+          </figcaption>
+        </figure>
+
+        <!-- 5. Manajemen Kompetisi Pasar Modal -->
         <figure class="gallery-card reveal" data-gallery-cat="acara">
           <button
             class="gallery-trigger"
@@ -520,63 +544,7 @@
           </figcaption>
         </figure>
 
-        <figure class="gallery-card reveal" data-gallery-cat="acara">
-          <button
-            class="gallery-trigger"
-            type="button"
-            data-lightbox-src="assets/images/ic-investor-gathering-2026.jpg"
-            data-lightbox-title="Investor Connect Day 3 — Investor Gathering KSPM UPR x KSPM FEB ULM"
-            data-lightbox-meta="Kepemimpinan · Banjarmasin · 12 September 2026"
-            data-lightbox-desc="Program Investor Connect (10–12 September 2026) yang mempertemukan KSPM GI-BEI UPR dengan KSPM FEB Universitas Lambung Mangkurat serta kunjungan korporasi ke PT United Tractors Tbk."
-          >
-            <img src="assets/images/ic-investor-gathering-2026.jpg" alt="Investor Gathering KSPM GI-BEI UPR bersama KSPM FEB ULM" loading="lazy">
-            <span class="gallery-overlay">Lihat foto</span>
-          </button>
-          <figcaption>
-            <span class="gallery-tag">Investor Connect</span>
-            <h3>Investor Gathering &times; KSPM ULM</h3>
-            <p>12 September 2026 &middot; FEB Universitas Lambung Mangkurat</p>
-          </figcaption>
-        </figure>
-
-        <figure class="gallery-card reveal" data-gallery-cat="acara">
-          <button
-            class="gallery-trigger"
-            type="button"
-            data-lightbox-src="assets/images/ic-kota-lama-2026.jpg"
-            data-lightbox-title="Investor Connect Day 2 — Koordinasi Tim"
-            data-lightbox-meta="Kepemimpinan · Investor Connect · September 2026"
-            data-lightbox-desc="Dokumentasi kebersamaan dan koordinasi delegasi KSPM GI-BEI UPR di hari kedua rangkaian Investor Connect 2026."
-          >
-            <img src="assets/images/ic-kota-lama-2026.jpg" alt="Delegasi KSPM GI-BEI UPR pada hari kedua Investor Connect" loading="lazy">
-            <span class="gallery-overlay">Lihat foto</span>
-          </button>
-          <figcaption>
-            <span class="gallery-tag">Investor Connect</span>
-            <h3>Delegasi Investor Connect Day 2</h3>
-            <p>Koordinasi lintas tim &amp; kebersamaan delegasi</p>
-          </figcaption>
-        </figure>
-
-        <figure class="gallery-card reveal" data-gallery-cat="kompetisi">
-          <button
-            class="gallery-trigger"
-            type="button"
-            data-lightbox-src="assets/images/fieldtrip-unic-2026.jpg"
-            data-lightbox-title="Field Trip — UNIC 2026 Banjarmasin"
-            data-lightbox-meta="Kompetisi Nasional · Universitas Lambung Mangkurat · Agustus 2026"
-            data-lightbox-desc="Kegiatan field trip susur sungai bersama para finalis ULM National Investment Competition (UNIC) 2026."
-          >
-            <img src="assets/images/fieldtrip-unic-2026.jpg" alt="Field Trip susur sungai finalis UNIC 2026 Banjarmasin" loading="lazy">
-            <span class="gallery-overlay">Lihat foto</span>
-          </button>
-          <figcaption>
-            <span class="gallery-tag">Kompetisi Nasional</span>
-            <h3>Field Trip Finalis UNIC 2026</h3>
-            <p>Networking finalis pasar modal di Banjarmasin</p>
-          </figcaption>
-        </figure>
-
+        <!-- 6. Kompetisi Trading Formal -->
         <figure class="gallery-card reveal" data-gallery-cat="acara">
           <button
             class="gallery-trigger"
@@ -596,6 +564,67 @@
           </figcaption>
         </figure>
 
+        <!-- 7. Karya Desain Publikasi -->
+        <figure class="gallery-card gallery-card-poster reveal" data-gallery-cat="desain">
+          <button
+            class="gallery-trigger"
+            type="button"
+            data-lightbox-src="assets/images/poster-pubg-manfest-2026.jpg"
+            data-lightbox-title="Poster PUBG Mobile Tournament — Management Festival 2026"
+            data-lightbox-meta="Desain Publikasi · HMJM FEB UPR · September 2026"
+            data-lightbox-desc="Materi publikasi resmi untuk pendaftaran turnamen PUBG Mobile dalam rangkaian Management Festival 2026 HMJM FEB Universitas Palangka Raya."
+          >
+            <img src="assets/images/poster-pubg-manfest-2026.jpg" alt="Poster PUBG Mobile Tournament Management Festival 2026 karya Natanael Wongkar" loading="lazy">
+            <span class="gallery-overlay">Perbesar karya</span>
+          </button>
+          <figcaption>
+            <span class="gallery-tag">Desain Publikasi</span>
+            <h3>Poster PUBG Mobile Tournament</h3>
+            <p>Management Festival 2026 &middot; HMJM FEB UPR</p>
+          </figcaption>
+        </figure>
+
+        <!-- 8. Koordinasi Lintas Organisasi -->
+        <figure class="gallery-card reveal" data-gallery-cat="acara">
+          <button
+            class="gallery-trigger"
+            type="button"
+            data-lightbox-src="assets/images/ic-kota-lama-2026.jpg"
+            data-lightbox-title="Rapat Investor Gathering Bersama KSPM FEB ULM"
+            data-lightbox-meta="Investor Connect Day 2 · KSPM GI-BEI UPR × KSPM FEB ULM · September 2026"
+            data-lightbox-desc="Rapat koordinasi dan persiapan Investor Gathering bersama KSPM FEB Universitas Lambung Mangkurat pada hari kedua rangkaian Investor Connect 2026."
+          >
+            <img src="assets/images/ic-kota-lama-2026.jpg" alt="Rapat Investor Gathering bersama KSPM FEB ULM pada Investor Connect Day 2" loading="lazy">
+            <span class="gallery-overlay">Lihat foto</span>
+          </button>
+          <figcaption>
+            <span class="gallery-tag">Investor Connect</span>
+            <h3>Rapat Investor Gathering Bersama KSPM FEB ULM</h3>
+            <p>Koordinasi persiapan lintas organisasi &middot; Investor Connect Day 2</p>
+          </figcaption>
+        </figure>
+
+        <!-- 9. Networking Finalis Nasional -->
+        <figure class="gallery-card reveal" data-gallery-cat="kompetisi">
+          <button
+            class="gallery-trigger"
+            type="button"
+            data-lightbox-src="assets/images/fieldtrip-unic-2026.jpg"
+            data-lightbox-title="Field Trip — UNIC 2026 Banjarmasin"
+            data-lightbox-meta="Kompetisi Nasional · Universitas Lambung Mangkurat · Agustus 2026"
+            data-lightbox-desc="Kegiatan field trip susur sungai bersama para finalis ULM National Investment Competition (UNIC) 2026."
+          >
+            <img src="assets/images/fieldtrip-unic-2026.jpg" alt="Field Trip susur sungai finalis UNIC 2026 Banjarmasin" loading="lazy">
+            <span class="gallery-overlay">Lihat foto</span>
+          </button>
+          <figcaption>
+            <span class="gallery-tag">Kompetisi Nasional</span>
+            <h3>Field Trip Finalis UNIC 2026</h3>
+            <p>Networking finalis pasar modal di Banjarmasin</p>
+          </figcaption>
+        </figure>
+
+        <!-- 10. Field Trip BOTC -->
         <figure class="gallery-card reveal" data-gallery-cat="acara">
           <button
             class="gallery-trigger"
