@@ -391,6 +391,7 @@ p {
 }
 
 .btn.text-btn {
+  background: transparent;
   padding-inline: 0.55rem;
   color: var(--ink-soft);
   text-decoration: underline;
