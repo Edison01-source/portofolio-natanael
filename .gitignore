@@ -1,0 +1,6 @@
+# Keep private research PDFs & OS clutter out of public repo
+assets/papers/
+*.pdf
+.DS_Store
+Thumbs.db
+desktop.ini
